@@ -1,0 +1,7 @@
+C:\Users\SENAI3EM\Downloads\TSOF-A02-Projeto-CustoFuncionarioApp-master\TSOF-A02-Projeto-CustoFuncionarioApp-master\CustoFuncionarioApp\obj\Debug\net8.0\CustoFuncionarioApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\SENAI3EM\Downloads\TSOF-A02-Projeto-CustoFuncionarioApp-master\TSOF-A02-Projeto-CustoFuncionarioApp-master\CustoFuncionarioApp\obj\Debug\net8.0\CustoFuncionarioApp.AssemblyInfoInputs.cache
+C:\Users\SENAI3EM\Downloads\TSOF-A02-Projeto-CustoFuncionarioApp-master\TSOF-A02-Projeto-CustoFuncionarioApp-master\CustoFuncionarioApp\obj\Debug\net8.0\CustoFuncionarioApp.AssemblyInfo.cs
+C:\Users\SENAI3EM\Downloads\TSOF-A02-Projeto-CustoFuncionarioApp-master\TSOF-A02-Projeto-CustoFuncionarioApp-master\CustoFuncionarioApp\obj\Debug\net8.0\CustoFuncionarioApp.csproj.CoreCompileInputs.cache
+C:\Users\SENAI3EM\Downloads\TSOF-A02-Projeto-CustoFuncionarioApp-master\TSOF-A02-Projeto-CustoFuncionarioApp-master\CustoFuncionarioApp\obj\Debug\net8.0\CustoFuncionarioApp.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\SENAI3EM\Downloads\TSOF-A02-Projeto-CustoFuncionarioApp-master\TSOF-A02-Projeto-CustoFuncionarioApp-master\CustoFuncionarioApp\obj\Debug\net8.0\CustoFuncionarioApp.RazorAssemblyInfo.cache
+C:\Users\SENAI3EM\Downloads\TSOF-A02-Projeto-CustoFuncionarioApp-master\TSOF-A02-Projeto-CustoFuncionarioApp-master\CustoFuncionarioApp\obj\Debug\net8.0\CustoFuncionarioApp.RazorAssemblyInfo.cs
